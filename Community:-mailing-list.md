@@ -1,0 +1,1 @@
+This page will document the development and maintenance of the mailing list that will be used from the community for community-based decision making of the project. More details will be added soon. 
