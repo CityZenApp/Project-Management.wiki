@@ -1,0 +1,1 @@
+This page will document the communication process of the community through IRC. More info will be added soon.
