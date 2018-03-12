@@ -1,0 +1,1 @@
+Page that will document the development process for the blockchain based system for the compensation of all contributors. More details about the idea will be added soon.
