@@ -1,0 +1,1 @@
+Page for the documentation of ideas about creating an info booth that will have CityZen as main software. More ideas will be added as soon as the community discussion evolves. 
