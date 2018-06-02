@@ -1,1 +1,0 @@
-This is the page where the community will work on developing the blockchain based system that will manage the in app cryto-payments. More details will be added soon.  
