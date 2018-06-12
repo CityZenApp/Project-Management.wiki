@@ -20,5 +20,7 @@ More info on how to join our Telegram channel soon.
 # Jitsi
 Channel: https://meet.jit.si/CityZenApp (needs more info).
 
-_Note: IRC and Telegram app messages are synchronized. This means every time someones publishes messages on IRC the same message is published on Telegrem and vice versa. _
+# Notes
+
+IRC and Telegram app messages are synchronized. This means every time someones publishes messages on IRC the same message is published on Telegrem and vice versa. _
 _Status: there has not been any community discussion from the community about this issue: https://github.com/CityZenApp/Project-Management/issues/47_
