@@ -9,7 +9,8 @@ To join CityZen app community channel please follow these steps:
 * download an Internet Relay Chat client (some of us use [XChat](https://en.wikipedia.org/wiki/XChat) - we propose to use [free software](https://www.fsf.org/about/what-is-free-software) clients if you want to assure the software you use respects your freedoms);
 * choose freenote from the list of networks to join the channel;
 * join the #cityzen channel;
-* participate and don't forget to respect our code of conduct. 
+You can also join through your web browser by visiting [webchat.freenode.net/?channels=cityzen](https://webchat.freenode.net/?channels=cityzen).
+While we are happy you are participating please don't forget to respect our code of conduct (link soon). 
 
 
 # Telegram 
